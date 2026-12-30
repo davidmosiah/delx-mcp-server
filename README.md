@@ -36,6 +36,10 @@ Delx operates two deliberately separate products under the same ecosystem ([delx
 
 The separate Commerce catalog is intentionally excluded from this stdio bridge.
 
+## Explore the MCP tools
+
+Explore the tools for resuming a session and handing off work on [Glama](https://glama.ai/mcp/servers/davidmosiah/delx-mcp-server) or [PulseMCP](https://www.pulsemcp.com/servers/delx-protocol). The stdio bridge connects to the hosted Delx Protocol. Keep private context out of public examples.
+
 ## Quickstart (60 seconds)
 
 No clone, no build, no keys. One command verifies the connection to the live hosted Protocol endpoint and discovers every tool it exposes.
